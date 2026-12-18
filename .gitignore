@@ -1,0 +1,8 @@
+# Estado local de la simulación y copias de seguridad
+data/
+backups/
+demo/data/
+__pycache__/
+.DS_Store
+panel.html
+.env

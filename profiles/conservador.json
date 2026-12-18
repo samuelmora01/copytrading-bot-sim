@@ -1,0 +1,66 @@
+{
+  "mode": "paper",
+  "description": "Pocas monedas grandes, sin apalancamiento, traders grandes y constantes",
+  "currency": {
+    "code": "USD",
+    "per_usd": 1,
+    "start_local": 1000
+  },
+  "start_capital": 1000,
+  "shadow_capital": 10000,
+  "poll_seconds": 60,
+  "allowed_coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP",
+    "BNB",
+    "DOGE",
+    "ADA",
+    "AVAX",
+    "LINK",
+    "LTC",
+    "HYPE"
+  ],
+  "risk": {
+    "max_leverage": 1.0,
+    "max_coin_pct": 0.5,
+    "max_daily_loss_pct": 0.03,
+    "min_trade_usd": 10,
+    "rebalance_band": 0.15,
+    "fee_rate": 0.00045,
+    "slippage_pct": 0.0005
+  },
+  "protection": {
+    "stop_loss_pct": 0.05,
+    "stop_cooldown_hours": 24,
+    "vol_lookback_days": 7,
+    "vol_min_scale": 0.3,
+    "crash_btc_24h": 0.05,
+    "crash_long_scale": 0.3,
+    "coin_block_min_losses": 3,
+    "coin_block_loss_pct": 0.03,
+    "coin_block_days": 7
+  },
+  "learning": {
+    "learn_every_hours": 24,
+    "min_history_days": 5,
+    "lookback_days": 21,
+    "dd_penalty": 2.5,
+    "max_weight": 0.2,
+    "retire_drawdown": 0.2
+  },
+  "discovery": {
+    "watch_size": 12,
+    "min_account_value": 250000,
+    "max_account_value": 50000000,
+    "min_month_roi": 0.03,
+    "max_month_roi": 0.5,
+    "min_alltime_pnl": 250000,
+    "max_month_turnover": 15,
+    "min_fill_span_days": 7,
+    "max_inactive_days": 14,
+    "check_top": 40
+  },
+  "ready_max_drawdown": 0.1
+}
